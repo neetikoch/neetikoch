@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/neeti-hero-premium2.svg" alt="Neeti Koch — Developer from Bangladesh" width="100%"></p>
 
-<p align="center"><a href="https://www.youtube.com/@neetikoch0"><img src="assets/neeti-badges-hacker.svg" alt="YouTube Bangladesh Developer" width="100%"></a></p>
+<p align="center"><a href="https://www.youtube.com/@neetikoch0"><img src="assets/neeti-badges-hacker2.svg" alt="YouTube Bangladesh Developer" width="100%"></a></p>
 
 <p align="center"><img src="assets/neeti-about-hacker2-v3.svg" alt="About me" width="100%"></p>
 <p align="center"><img src="assets/neeti-tools-hacker-v3.svg" alt="Languages and Tools" width="100%"></p>
