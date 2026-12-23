@@ -3,10 +3,17 @@
 </p>
 
 <p align="center">
+  <img src="assets/neeti-typing.svg" alt="Developer, Culture Storyteller, GTA Shorts Creator" width="80%">
+</p>
+
+<p align="center">
   <a href="https://www.youtube.com/@neetikoch0"><img src="https://img.shields.io/badge/YouTube-@neetikoch0-E8C476?style=for-the-badge&logo=youtube&logoColor=06110D" alt="YouTube"></a>
   <img src="https://img.shields.io/badge/Bangladesh-0E2A1F?style=for-the-badge&logoColor=F5EFE0" alt="Bangladesh">
   <img src="https://img.shields.io/badge/Developer-2EE6A8?style=for-the-badge&logoColor=06110D" alt="Developer">
+  <img src="https://komarev.com/ghpvc/?username=neetikoch&label=Profile%20views&color=0E2A1F&style=for-the-badge" alt="Profile views">
 </p>
+
+<p align="center"><img src="assets/neeti-divider.svg" width="100%"></p>
 
 <p align="center">
   <img src="assets/neeti-proof.svg" alt="Proof, on the record" width="100%">
@@ -18,6 +25,15 @@
 
 <p align="center">
   <img src="assets/neeti-skills.svg" alt="Skills and tools" width="100%">
+</p>
+
+<p align="center"><img src="assets/neeti-divider.svg" width="100%"></p>
+
+## 📊 GitHub at a glance
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=neetikoch&show_icons=true&theme=dark&bg_color=06110D&title_color=E8C476&icon_color=2EE6A8&text_color=F5EFE0&border_color=0E2A1F" alt="GitHub stats" height="165">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=neetikoch&layout=compact&theme=dark&bg_color=06110D&title_color=E8C476&text_color=F5EFE0&border_color=0E2A1F" alt="Top languages" height="165">
 </p>
 
 ## 📈 The commit log — a year of building
