@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/neeti-hero.svg" alt="Neeti Koch — Developer from Bangladesh" width="100%">
+  <img src="assets/neeti-hero-v2.svg" alt="Neeti Koch — Developer from Bangladesh" width="100%">
 </p>
 
 <p align="center">
