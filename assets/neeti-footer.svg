@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90" role="img" aria-label="Thanks for visiting">
+  <defs><linearGradient id="fbg" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#06110D"/><stop offset=".5" stop-color="#0E2A1F"/><stop offset="1" stop-color="#06110D"/>
+  </linearGradient></defs>
+  <rect width="1200" height="90" fill="url(#fbg)"/>
+  <path d="M0 62 Q 300 30 600 56 T 1200 50" fill="none" stroke="#E8C476" stroke-opacity=".6" stroke-width="2" stroke-dasharray="5 9">
+    <animate attributeName="stroke-dashoffset" values="0;-140" dur="9s" repeatCount="indefinite"/>
+  </path>
+  <text x="600" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#F5EFE0">Thanks for visiting 🌿</text>
+</svg>
