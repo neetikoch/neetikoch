@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="60" viewBox="0 0 900 60" role="img" aria-label="Developer, culture storyteller, GTA Shorts creator">
+<rect width="900" height="60" rx="30" fill="#0A1F16" stroke="#2EE6A8" stroke-opacity=".5"/>
+<text x="450" y="39" text-anchor="middle" font-family="Verdana" font-size="24" fill="#F5EFE0">
+<tspan>Developer<tspan fill="#E8C476"> 🌿 </tspan>Culture Storyteller<tspan fill="#E8C476"> 🌿 </tspan>GTA Shorts Creator</tspan>
+<animate attributeName="opacity" values="1;.55;1" dur="3s" repeatCount="indefinite"/></text></svg>
