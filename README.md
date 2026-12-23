@@ -2,31 +2,29 @@
   <img src="assets/neeti-hero.svg" alt="Neeti Koch — Developer from Bangladesh" width="100%">
 </p>
 
-## Hello, I'm Neeti 👋
+<p align="center">
+  <a href="https://www.youtube.com/@neetikoch0"><img src="https://img.shields.io/badge/YouTube-@neetikoch0-E8C476?style=for-the-badge&logo=youtube&logoColor=06110D" alt="YouTube"></a>
+  <img src="https://img.shields.io/badge/Bangladesh-0E2A1F?style=for-the-badge&logoColor=F5EFE0" alt="Bangladesh">
+  <img src="https://img.shields.io/badge/Developer-2EE6A8?style=for-the-badge&logoColor=06110D" alt="Developer">
+</p>
 
-Developer from Bangladesh. I'm building **Living Culture Exchange** — a website where anyone can log in with Gmail and share the culture of their own village: its festivals, food, clothes and traditions. Every village has a story.
+<p align="center">
+  <img src="assets/neeti-proof.svg" alt="Proof, on the record" width="100%">
+</p>
 
-## 🌱 Now building
+<p align="center">
+  <img src="assets/neeti-projects.svg" alt="Projects, not assignments" width="100%">
+</p>
 
-**Living Culture Exchange** *(in progress)*
-A public culture-story website — Gmail login, photo posts, people search and profiles.
-`Vercel` · `Firebase` · `HTML` · `CSS` · `JavaScript`
+<p align="center">
+  <img src="assets/neeti-skills.svg" alt="Skills and tools" width="100%">
+</p>
 
-## 🛠️ Skills & tools
-
-**Languages:** HTML · CSS · JavaScript · Python
-
-**Tools:** VS Code · Git · GitHub · Vercel · Firebase
-
-## 📈 A year of building
+## 📈 The commit log — a year of building
 
 <p align="center">
   <img src="https://ghchart.rshah.org/2EE6A8/neetikoch" alt="GitHub contribution chart" width="100%">
 </p>
-
-## 🔗 Find me
-
-- YouTube: [@neetikoch0](https://www.youtube.com/@neetikoch0)
 
 <p align="center">
   <img src="assets/neeti-footer.svg" alt="Thanks for visiting" width="100%">
