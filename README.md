@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/neeti-hero-premium.svg" alt="Neeti Koch — Developer from Bangladesh" width="100%"></p>
+<p align="center"><img src="assets/neeti-hero-premium2.svg" alt="Neeti Koch — Developer from Bangladesh" width="100%"></p>
 
 <p align="center">
   <a href="https://www.youtube.com/@neetikoch0"><img src="https://img.shields.io/badge/YouTube-@neetikoch0-E8C476?style=for-the-badge&logo=youtube&logoColor=020604" alt="YouTube"></a>
@@ -19,6 +19,6 @@
 
 <p align="center"><img src="assets/neeti-commit-hacker.svg" alt="The commit log" width="100%"></p>
 
-<p align="center"><img src="https://ghchart.rshah.org/00FF88/neetikoch" alt="GitHub contribution chart" width="100%"></p>
+<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=neetikoch&bg_color=020604&color=00FF88&line=00FF88&point=F5EFE0&area=true&hide_border=true" alt="GitHub contribution chart" width="100%"></p>
 
 <p align="center"><img src="assets/neeti-footer-hacker.svg" alt="Thanks for visiting" width="100%"></p>
