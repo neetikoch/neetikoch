@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="64" viewBox="0 0 900 64">
+<defs><clipPath id="reveal"><rect x="70" y="0" height="64"><animate attributeName="width" values="0;760;760;0" keyTimes="0;.55;.85;1" dur="7s" repeatCount="indefinite"/></rect></clipPath></defs>
+<rect width="900" height="64" rx="32" fill="#0A1F16" stroke="#2EE6A8" stroke-opacity=".55"/>
+<text x="450" y="41" text-anchor="middle" font-family="Verdana" font-size="24" fill="#F5EFE0" clip-path="url(#reveal)">Developer 🌿 Culture Storyteller 🌿 GTA Shorts Creator</text>
+<rect y="14" width="3" height="36" fill="#E8C476"><animate attributeName="x" values="70;830;830;70" keyTimes="0;.55;.85;1" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0;1" dur="1s" repeatCount="indefinite"/></rect></svg>
