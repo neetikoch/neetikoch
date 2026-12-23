@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/neeti-hero-v2.svg" alt="Neeti Koch — Developer from Bangladesh" width="100%">
+  <img src="assets/neeti-hero-v3.svg" alt="Neeti Koch — Developer from Bangladesh" width="100%">
 </p>
 
 <p align="center">
-  <img src="assets/neeti-typing.svg" alt="Developer, Culture Storyteller, GTA Shorts Creator" width="80%">
+  <img src="assets/neeti-typing-v2.svg" alt="Developer, Culture Storyteller, GTA Shorts Creator" width="80%">
 </p>
 
 <p align="center">
