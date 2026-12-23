@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/neeti-typing-v2.svg" alt="Developer, Culture Storyteller, GTA Shorts Creator" width="80%">
+  <img src="assets/neeti-typing-v3.svg" alt="Developer, Culture Storyteller, Web Creator" width="80%">
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 <p align="center"><img src="assets/neeti-divider.svg" width="100%"></p>
 
 <p align="center">
-  <img src="assets/neeti-proof.svg" alt="Proof, on the record" width="100%">
+  <img src="assets/neeti-proof-v2.svg" alt="Proof, on the record" width="100%">
 </p>
 
 <p align="center">
