@@ -19,6 +19,6 @@
 
 <p align="center"><img src="assets/neeti-commit-hacker.svg" alt="The commit log" width="100%"></p>
 
-<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=neetikoch&bg_color=020604&color=00FF88&line=00FF88&point=F5EFE0&area=true&hide_border=true" alt="GitHub contribution chart" width="100%"></p>
+<p align="center"><img src="https://streak-stats.demolab.com?user=neetikoch&background=020604&border=00FF88&stroke=00FF88&ring=00FF88&fire=00FF88&currStreakNum=F5EFE0&sideNums=F5EFE0&currStreakLabel=00FF88&sideLabels=9FD8B8&dates=9FD8B8&hide_border=false" alt="GitHub contribution chart" width="100%"></p>
 
 <p align="center"><img src="assets/neeti-footer-hacker.svg" alt="Thanks for visiting" width="100%"></p>
